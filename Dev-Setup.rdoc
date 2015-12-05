@@ -36,3 +36,10 @@ Your Ionic project is ready to go! Some quick tips:
  * Simulate your app: ionic emulate <PLATFORM>
  * Run your app on a device: ionic run <PLATFORM>
  * Package an app using Ionic package service: ionic package <MODE> <PLATFORM>
+
+---------------------------------------------------
+BUILD SUCCESSFUL
+
+Total time: 2 mins 35.094 secs
+Built the following apk(s):
+    C:\Dev\CordovaProject\myApp\platforms\android\build\outputs\apk\android-debug.apk
